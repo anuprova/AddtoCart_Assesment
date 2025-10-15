@@ -1,0 +1,138 @@
+{
+  "product": [
+    {
+      "name": "Wireless Bluetooth Headphones",
+      "category": "Electronics",
+      "price": 2499,
+      "currency": "INR",
+      "stock": 34,
+      "rating": 4.5,
+      "description": "Noise cancelling headphones with long battery life.",
+      "image": "https://via.placeholder.com/200x200?text=Headphones",
+      "id": "5d27"
+    },
+    {
+      "name": "Classic White Sneakers",
+      "category": "Footwear",
+      "price": 1799,
+      "currency": "INR",
+      "stock": 56,
+      "rating": 4.2,
+      "description": "Stylish sneakers for daily wear.",
+      "image": "https://via.placeholder.com/200x200?text=Sneakers",
+      "id": "6630"
+    },
+    {
+      "name": "Smart LED Bulb",
+      "category": "Home Appliances",
+      "price": 699,
+      "currency": "INR",
+      "stock": 120,
+      "rating": 4.6,
+      "description": "Voice controlled color changing bulb.",
+      "image": "https://via.placeholder.com/200x200?text=LED+Bulb",
+      "id": "2733"
+    },
+    {
+      "name": "Leather Wallet",
+      "category": "Accessories",
+      "price": 899,
+      "currency": "INR",
+      "stock": 42,
+      "rating": 4.1,
+      "description": "Multi-compartment wallet made of genuine leather.",
+      "image": "https://via.placeholder.com/200x200?text=Wallet",
+      "id": "41c9"
+    },
+    {
+      "name": "Fitness Smartwatch",
+      "category": "Electronics",
+      "price": 3499,
+      "currency": "INR",
+      "stock": 25,
+      "rating": 4.7,
+      "description": "Heart rate monitoring and step tracking smartwatch.",
+      "image": "https://via.placeholder.com/200x200?text=Smartwatch",
+      "id": "057a"
+    },
+    {
+      "name": "Cotton T-Shirt",
+      "category": "Clothing",
+      "price": 399,
+      "currency": "INR",
+      "stock": 80,
+      "rating": 4.3,
+      "description": "Soft cotton t-shirt available in multiple colors.",
+      "image": "https://via.placeholder.com/200x200?text=T-Shirt",
+      "id": "58a9"
+    },
+    {
+      "name": "Non-Stick Frying Pan",
+      "category": "Kitchenware",
+      "price": 599,
+      "currency": "INR",
+      "stock": 60,
+      "rating": 4.5,
+      "description": "Durable non-stick pan for easy cooking.",
+      "image": "https://via.placeholder.com/200x200?text=Frying+Pan",
+      "id": "08dc"
+    },
+    {
+      "name": "Portable Power Bank",
+      "category": "Electronics",
+      "price": 999,
+      "currency": "INR",
+      "stock": 50,
+      "rating": 4.4,
+      "description": "Fast charging power bank, 10000mAh.",
+      "image": "https://via.placeholder.com/200x200?text=Power+Bank",
+      "id": "e341"
+    },
+    {
+      "name": "Eco-Friendly Water Bottle",
+      "category": "Accessories",
+      "price": 349,
+      "currency": "INR",
+      "stock": 100,
+      "rating": 4.8,
+      "description": "Reusable BPA-free water bottle.",
+      "image": "https://via.placeholder.com/200x200?text=Water+Bottle",
+      "id": "057f"
+    },
+    {
+      "name": "Bluetooth Speaker",
+      "category": "Electronics",
+      "price": 1599,
+      "currency": "INR",
+      "stock": 70,
+      "rating": 4.6,
+      "description": "Portable Bluetooth speaker with deep bass.",
+      "image": "https://via.placeholder.com/200x200?text=Speaker",
+      "id": "f824"
+    }
+  ],
+  "cart": [
+    {
+      "id": "5d27",
+      "name": "Wireless Bluetooth Headphones",
+      "category": "Electronics",
+      "price": 2499,
+      "currency": "INR",
+      "stock": 34,
+      "rating": 4.5,
+      "description": "Noise cancelling headphones with long battery life.",
+      "image": "https://via.placeholder.com/200x200?text=Headphones"
+    },
+    {
+      "id": "5d27",
+      "name": "Wireless Bluetooth Headphones",
+      "category": "Electronics",
+      "price": 2499,
+      "currency": "INR",
+      "stock": 34,
+      "rating": 4.5,
+      "description": "Noise cancelling headphones with long battery life.",
+      "image": "https://via.placeholder.com/200x200?text=Headphones"
+    }
+  ]
+}
